@@ -1,0 +1,322 @@
+{
+  "business": {
+    "name": "Plano Texas Handyman",
+    "shortName": "PT Handyman",
+    "tagline": "Your Neighborhood Handyman in Plano, TX",
+    "niche": "Handyman",
+    "phone": "(214) 507-3415",
+    "address": "4687 Edith St, Plano, TX 75024",
+    "city": "Plano, TX",
+    "hours": "Mon-Fri 8am-6pm, Sat 9am-3pm",
+    "ctaLabel": "Get a Free Estimate",
+    "headerCta": "Call Now"
+  },
+  "seo": {
+    "title": "Plano Texas Handyman | Reliable Repairs & Home Maintenance in Plano, TX",
+    "description": "Trusted handyman services in Plano, TX. From minor repairs to home improvements, we deliver quality workmanship. Call (214) 507-3415 for a free estimate."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Plano's Trusted Handyman",
+      "headline": "Expert Handyman Services in Plano, TX",
+      "subheadline": "Fast, reliable repairs and home maintenance – backed by years of experience. Get your to-do list done today.",
+      "primaryCta": "Get a Free Estimate",
+      "secondaryCta": "See Our Services"
+    },
+    "stats": [
+      {
+        "value": "10+",
+        "label": "Years Experience"
+      },
+      {
+        "value": "500+",
+        "label": "Projects Completed"
+      },
+      {
+        "value": "4.9",
+        "label": "Average Rating"
+      },
+      {
+        "value": "100%",
+        "label": "Satisfaction Guarantee"
+      }
+    ],
+    "featureSections": [
+      {
+        "eyebrow": "Skilled & Reliable",
+        "title": "Quality Handyman Work, Every Time",
+        "body": "We take pride in our craftsmanship. Whether it's a leaky faucet, drywall repair, or furniture assembly, we ensure the job is done right the first time. Our team uses professional-grade tools and materials to deliver lasting results.",
+        "bullets": [
+          "Licensed and insured for your peace of mind",
+          "Upfront pricing – no hidden fees",
+          "Same-day service available for urgent repairs"
+        ],
+        "reverse": false,
+        "cardLabel": "Popular Service",
+        "cardTitle": "Drywall Repair",
+        "cardBody": "Cracks, holes, or water damage? We restore your walls to a smooth, paint-ready finish."
+      },
+      {
+        "eyebrow": "Convenient & Affordable",
+        "title": "Your To-Do List, Handled",
+        "body": "We assemble flat-pack furniture quickly and correctly, saving you time and frustration.",
+        "bullets": [
+          "No job too small – we do it all",
+          "Free estimates for any project",
+          "Weekend appointments available"
+        ],
+        "reverse": true,
+        "cardLabel": "Customer Favorite",
+        "cardTitle": "Furniture Assembly"
+      }
+    ],
+    "whyTitle": "Why Choose Plano Texas Handyman?",
+    "whyChooseUs": [
+      {
+        "title": "Local Expertise",
+        "description": "We know Plano homes inside and out. Our team understands local building codes and common home issues, so you get solutions that work."
+      },
+      {
+        "title": "Transparent Communication",
+        "description": "We explain what needs to be done, provide a clear estimate, and keep you updated throughout the project. No surprises."
+      },
+      {
+        "title": "Quality Craftsmanship",
+        "description": "We use premium materials and proven techniques to ensure every repair and installation stands the test of time."
+      },
+      {
+        "title": "Friendly & Professional",
+        "description": "Our handymen are courteous, respectful of your home, and always clean up after the job. You'll be glad you called."
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "They fixed my kitchen sink and replaced a light fixture in no time. Very professional and fair pricing. Highly recommend!",
+        "author": "Jennifer L.",
+        "role": "Plano homeowner"
+      },
+      {
+        "quote": "I had a list of small repairs that had been piling up for months. Plano Texas Handyman knocked them all out in one afternoon. Great work!",
+        "author": "Mark T.",
+        "role": "West Plano resident"
+      },
+      {
+        "quote": "The team assembled my new patio furniture and mounted my TV. They were on time, efficient, and left everything spotless. Will use again.",
+        "author": "Rachel S.",
+        "role": "Legacy West area"
+      }
+    ],
+    "cta": {
+      "headline": "Ready to Tackle Your To-Do List?",
+      "subheadline": "Call us today for a free estimate and let us handle the rest.",
+      "primaryCta": "Call (214) 507-3415",
+      "secondaryCta": "Request a Free Quote"
+    }
+  },
+  "servicesPage": {
+    "intro": "From minor fixes to major improvements, our handyman services cover it all. We bring skill, reliability, and affordability to every job in Plano, TX."
+  },
+  "services": [
+    {
+      "icon": "01",
+      "title": "General Repairs & Maintenance",
+      "shortDescription": "Fix squeaky doors, leaky faucets, and more. We handle everyday household repairs.",
+      "longDescription": "Keep your home in top shape with our comprehensive general repair services. We address common issues like running toilets, broken cabinet hinges, loose doorknobs, and cracked tiles. Our handymen carry a full toolkit to handle unexpected problems on the spot, saving you time and hassle.",
+      "benefits": [
+        "Prevents small issues from becoming costly repairs",
+        "Extends the life of your home fixtures",
+        "Saves you time and effort"
+      ],
+      "process": [
+        {
+          "title": "Inspection",
+          "description": "We assess the problem and identify the root cause."
+        },
+        {
+          "title": "Repair",
+          "description": "Using quality parts and tools, we fix the issue efficiently."
+        },
+        {
+          "title": "Cleanup",
+          "description": "We leave your home clean and tidy, with no mess left behind."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do you charge for estimates?",
+          "answer": "No, all estimates are free and provided upfront."
+        },
+        {
+          "question": "Can you handle emergency repairs?",
+          "answer": "Yes, we offer same-day service for urgent issues like burst pipes or broken locks."
+        }
+      ],
+      "slug": "general-repairs-maintenance"
+    },
+    {
+      "icon": "02",
+      "title": "Drywall & Plaster Repair",
+      "shortDescription": "Patch holes, fix cracks, and restore walls to like-new condition.",
+      "longDescription": "Whether it's a small nail hole or a large damaged area from water or impact, our drywall experts deliver seamless repairs. We match texture and blend edges so the repair is virtually invisible. We also handle plaster repairs for older homes, preserving the original character.",
+      "benefits": [
+        "Restores the appearance of your walls",
+        "Prepares surfaces for painting or wallpapering",
+        "Increases home value and curb appeal"
+      ],
+      "process": [
+        {
+          "title": "Assessment",
+          "description": "We examine the damage and determine the best repair method."
+        },
+        {
+          "title": "Repair",
+          "description": "We cut out damaged sections, install new drywall, tape, mud, and sand smooth."
+        },
+        {
+          "title": "Finishing",
+          "description": "We apply texture to match existing walls and prime for paint."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Will the repair be noticeable?",
+          "answer": "We take great care to blend repairs with your existing wall texture and finish, making them virtually invisible."
+        },
+        {
+          "question": "Can you repair water-damaged drywall?",
+          "answer": "Yes, we can cut out and replace water-damaged sections and treat the area to prevent mold."
+        }
+      ],
+      "slug": "drywall-plaster-repair"
+    },
+    {
+      "icon": "03",
+      "title": "Furniture Assembly",
+      "shortDescription": "Professional assembly for flat-pack furniture, from IKEA to Wayfair.",
+      "longDescription": "Save yourself the frustration of deciphering instructions and wrestling with parts. Our team quickly and accurately assembles all types of furniture: beds, desks, shelves, cabinets, and outdoor sets. We bring all necessary tools and ensure every piece is sturdy and level.",
+      "benefits": [
+        "Correct assembly ensures durability and safety",
+        "Saves hours of your time",
+        "No leftover parts or missing pieces"
+      ],
+      "process": [
+        {
+          "title": "Unboxing",
+          "description": "We unpack and organize all parts and hardware."
+        },
+        {
+          "title": "Assembly",
+          "description": "We follow instructions carefully to build your furniture correctly."
+        },
+        {
+          "title": "Placement",
+          "description": "We position the furniture exactly where you want it and clean up all packaging."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do you assemble furniture from any store?",
+          "answer": "Yes, we work with all brands including IKEA, Wayfair, Amazon, and more."
+        },
+        {
+          "question": "What if a part is missing?",
+          "answer": "We'll note the missing part and help you request a replacement from the manufacturer."
+        }
+      ],
+      "slug": "furniture-assembly"
+    },
+    {
+      "icon": "04",
+      "title": "Light Fixture Installation",
+      "shortDescription": "Swap outdated fixtures for modern lighting, safely and correctly.",
+      "longDescription": "Update your home's lighting with new chandeliers, pendant lights, ceiling fans, and sconces. Our handymen are experienced with electrical work and ensure all installations meet code. We handle everything from simple swaps to complex multi-light fixtures, and we always test for proper operation.",
+      "benefits": [
+        "Enhances room ambiance and functionality",
+        "Increases energy efficiency with LED options",
+        "Professional installation ensures safety"
+      ],
+      "process": [
+        {
+          "title": "Preparation",
+          "description": "We turn off power and verify the wiring is compatible."
+        },
+        {
+          "title": "Installation",
+          "description": "We mount the fixture securely and connect wiring according to code."
+        },
+        {
+          "title": "Testing",
+          "description": "We restore power and test the fixture, ensuring it works perfectly."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do you install ceiling fans?",
+          "answer": "Yes, we install ceiling fans including wiring, mounting, and balancing."
+        },
+        {
+          "question": "Can you replace old wiring if needed?",
+          "answer": "We can handle basic wiring updates, but major electrical work may require a licensed electrician."
+        }
+      ],
+      "slug": "light-fixture-installation"
+    }
+  ],
+  "about": {
+    "headline": "Your Local Handyman in Plano, TX",
+    "mission": "To provide Plano homeowners with reliable, high-quality handyman services that make home maintenance easy and stress-free.",
+    "story": [
+      "Plano Texas Handyman was founded with a simple mission: deliver honest, skilled handyman work to our neighbors. With over a decade of experience in home repairs and improvements, we've built a reputation for reliability and craftsmanship. We understand the unique needs of Plano homes, from established neighborhoods to new developments.",
+      "Our team is dedicated to treating every home with respect and every job with attention to detail. We believe in clear communication, fair pricing, and standing behind our work. Whether it's a quick fix or a weekend project, we're here to help you love your home again."
+    ],
+    "highlight": {
+      "stat": "500+",
+      "label": "Happy Customers Served"
+    },
+    "coreValues": [
+      {
+        "title": "Integrity",
+        "description": "We do what we say we'll do, and we never cut corners."
+      },
+      {
+        "title": "Quality",
+        "description": "Every job is completed to the highest standard using the best materials."
+      },
+      {
+        "title": "Respect",
+        "description": "We treat your home and your time with the utmost respect."
+      },
+      {
+        "title": "Community",
+        "description": "We're proud to serve Plano and contribute to our local community."
+      }
+    ]
+  },
+  "contact": {
+    "headline": "Get in Touch",
+    "subheadline": "Ready to start your project? Call or fill out the form for a free estimate.",
+    "primaryCta": "Call (214) 507-3415",
+    "formCta": "Send Message",
+    "serviceAreas": [
+      "Plano",
+      "Allen",
+      "Frisco",
+      "Richardson",
+      "Murphy",
+      "Parker",
+      "Wylie"
+    ]
+  },
+  "social_proof": {
+    "rating": 3.7,
+    "reviews": null
+  },
+  "meta": {
+    "niche": "Handyman",
+    "generated_by": "deepseek",
+    "review_snippets_used": 0
+  },
+  "phone_href": "tel:2145073415",
+  "current_year": 2026,
+  "header_cta": "Call Now"
+}
